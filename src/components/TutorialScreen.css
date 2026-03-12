@@ -1,0 +1,33 @@
+.tut-screen { min-height: 100vh; display: flex; flex-direction: column; background: var(--bg); }
+.tut-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 20px; background: var(--surface); border-bottom: 1px solid var(--border);
+}
+.tut-header h2 { font-size: 17px; }
+.tut-body { max-width: 680px; margin: 0 auto; width: 100%; padding: 24px 20px 48px; display: flex; flex-direction: column; gap: 20px; }
+
+.tut-section { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+.tut-icon { font-size: 32px; margin-bottom: 10px; }
+.tut-section h3 { font-size: 17px; color: var(--accent); margin-bottom: 10px; }
+.tut-section p { font-size: 15px; line-height: 1.8; }
+.tut-section strong { color: var(--gold); }
+
+.tut-example { background: #0d0a1a; border-radius: 10px; padding: 16px; margin: 12px 0; }
+.scenario-label { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+.agents-row { display: flex; gap: 10px; justify-content: center; margin-bottom: 12px; }
+.tut-agent { display: flex; flex-direction: column; align-items: center; gap: 4px; opacity: 0.4; }
+.tut-agent.active { opacity: 1; }
+.ta-emoji { font-size: 24px; }
+.ta-name { font-size: 12px; color: var(--muted); }
+.ta-key { font-size: 14px; }
+.tut-arrow { text-align: center; font-size: 14px; color: var(--success); font-weight: 600; }
+
+.math-visual { background: #0a0516; border: 1px solid #2d1f5a; border-radius: 10px; padding: 14px; margin: 12px 0; }
+.mv-label { font-size: 12px; color: var(--muted); margin-bottom: 8px; text-align: center; }
+.polynomial-svg { width: 100%; height: auto; }
+.mv-note { font-size: 13px; color: var(--muted); text-align: center; margin-top: 8px; }
+
+.use-cases { list-style: none; display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
+.use-cases li { font-size: 15px; line-height: 1.6; }
+
+.tut-cta { display: flex; justify-content: center; }
